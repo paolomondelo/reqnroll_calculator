@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "dgSpecHash": "+YxNfJoOk4A=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\paolo\\Desktop\\Test Automation Demo\\reqnroll_calculator_exercise\\CalculatorBDD.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\paolo\\.nuget\\packages\\cucumber.cucumberexpressions\\17.1.0\\cucumber.cucumberexpressions.17.1.0.nupkg.sha512",
+    "C:\\Users\\paolo\\.nuget\\packages\\cucumber.htmlformatter\\22.2.0\\cucumber.htmlformatter.22.2.0.nupkg.sha512",
+    "C:\\Users\\paolo\\.nuget\\packages\\cucumber.messages\\30.1.0\\cucumber.messages.30.1.0.nupkg.sha512",
+    "C:\\Users\\paolo\\.nuget\\packages\\fluentassertions\\6.12.0\\fluentassertions.6.12.0.nupkg.sha512",
+    "C:\\Users\\paolo\\.nuget\\packages\\gherkin\\35.0.0\\gherkin.35.0.0.nupkg.sha512",
+    "C:\\Users\\paolo\\.nuget\\packages\\microsoft.bcl.asyncinterfaces\\9.0.6\\microsoft.bcl.asyncinterfaces.9.0.6.nupkg.sha512",
+    "C:\\Users\\paolo\\.nuget\\packages\\microsoft.codecoverage\\17.11.1\\microsoft.codecoverage.17.11.1.nupkg.sha512",
+    "C:\\Users\\paolo\\.nuget\\packages\\microsoft.extensions.dependencymodel\\8.0.2\\microsoft.extensions.dependencymodel.8.0.2.nupkg.sha512",
+    "C:\\Users\\paolo\\.nuget\\packages\\microsoft.net.test.sdk\\17.11.1\\microsoft.net.test.sdk.17.11.1.nupkg.sha512",
+    "C:\\Users\\paolo\\.nuget\\packages\\microsoft.testplatform.objectmodel\\17.11.1\\microsoft.testplatform.objectmodel.17.11.1.nupkg.sha512",
+    "C:\\Users\\paolo\\.nuget\\packages\\microsoft.testplatform.testhost\\17.11.1\\microsoft.testplatform.testhost.17.11.1.nupkg.sha512",
+    "C:\\Users\\paolo\\.nuget\\packages\\newtonsoft.json\\13.0.1\\newtonsoft.json.13.0.1.nupkg.sha512",
+    "C:\\Users\\paolo\\.nuget\\packages\\nunit\\4.2.2\\nunit.4.2.2.nupkg.sha512",
+    "C:\\Users\\paolo\\.nuget\\packages\\nunit.analyzers\\4.4.0\\nunit.analyzers.4.4.0.nupkg.sha512",
+    "C:\\Users\\paolo\\.nuget\\packages\\nunit3testadapter\\4.6.0\\nunit3testadapter.4.6.0.nupkg.sha512",
+    "C:\\Users\\paolo\\.nuget\\packages\\reqnroll\\3.3.3\\reqnroll.3.3.3.nupkg.sha512",
+    "C:\\Users\\paolo\\.nuget\\packages\\reqnroll.nunit\\3.3.3\\reqnroll.nunit.3.3.3.nupkg.sha512",
+    "C:\\Users\\paolo\\.nuget\\packages\\reqnroll.tools.msbuild.generation\\3.3.3\\reqnroll.tools.msbuild.generation.3.3.3.nupkg.sha512",
+    "C:\\Users\\paolo\\.nuget\\packages\\system.configuration.configurationmanager\\4.4.0\\system.configuration.configurationmanager.4.4.0.nupkg.sha512",
+    "C:\\Users\\paolo\\.nuget\\packages\\system.reflection.metadata\\1.6.0\\system.reflection.metadata.1.6.0.nupkg.sha512",
+    "C:\\Users\\paolo\\.nuget\\packages\\system.security.cryptography.protecteddata\\4.4.0\\system.security.cryptography.protecteddata.4.4.0.nupkg.sha512",
+    "C:\\Users\\paolo\\.nuget\\packages\\system.text.json\\8.0.5\\system.text.json.8.0.5.nupkg.sha512",
+    "C:\\Users\\paolo\\.nuget\\packages\\system.threading.channels\\9.0.6\\system.threading.channels.9.0.6.nupkg.sha512"
+  ],
+  "logs": []
+}
